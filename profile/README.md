@@ -23,5 +23,7 @@ Moreover, if you enjoy PvP, bridging, and quick gameplay, DonutNetwork.eu is jus
 ## Info
 
 Server-IP: `donutnetwork.eu`
+
 Website: https://www.donutnetwork.eu/
+
 Discord: https://dc.donutnetwork.eu/
