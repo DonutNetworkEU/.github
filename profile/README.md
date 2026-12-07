@@ -1,3 +1,7 @@
+# DonutNetwork.eu
+
+## About
+
 The DonutNetwork.eu is a Minecraft server for people who enjoy fast and fun gameplay. It primarily runs on the Minecraft 1.8 version, which is still popular among players due to its smooth PvP and movement features. On this server, you can learn how to clutch and reduce. Clutching and reducing are essential skills for people who want to improve at Minecraft PvP and building. Newbies and experienced players will find this server useful.There are several game modes on the DonutNetwork.eu platform.
 
 One of the most favorite game modes is called Clutches. This mode is about learning and improving your block clutch skills with various of presets, but you may create your own custom one!
@@ -15,3 +19,9 @@ One large advantage of DonutNetwork.eu is that you can connect to many different
 DonutNetwork.eu is an entertaining Minecraft network that allows you to practice, play, and develop yourself. You can play solo or with friends, and there are always new things to learn, such as different game modes.
 
 Moreover, if you enjoy PvP, bridging, and quick gameplay, DonutNetwork.eu is just the right place for you.
+
+## Info
+
+Server-IP: `donutnetwork.eu`
+Website: https://www.donutnetwork.eu/
+Discord: https://dc.donutnetwork.eu/
